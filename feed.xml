@@ -31,6 +31,27 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
                     <itunes:episode>1</itunes:episode>
+                <title><![CDATA[AI 的芯片租金跌了——东西多了就便宜]]></title>
+                <itunes:title><![CDATA[AI 的芯片租金跌了——东西多了就便宜]]></itunes:title>
+                <description>
+                    <![CDATA[<p style="color:#333333;font-weight:normal;font-size:16px;line-height:30px;font-family:Helvetica,Arial,sans-serif;hyphens:auto;text-align:justify;" data-flag="normal">1. 租金跌了：11 月 24–25 日，据报道 SpaceX 把 Blackwell 小集群的现货租金从每小时约 15–15.5 美元降到 10–12 美元，降幅约 20%–35%；Anthropic 不再续租约 5 万张 H200，这批算力以约每小时 5 美元重新招租。</p><p style="color:#333333;font-weight:normal;font-size:16px;line-height:30px;font-family:Helvetica,Arial,sans-serif;hyphens:auto;text-align:justify;" data-flag="normal">2. 不是崩盘：三个指数都在跌，B200 跌 8.8%，H200 跌 16%，B300 跌 24%；但研究公司 New Street 说，这不是崩盘——小买家的价格只是降到了接近大客户的价格。而且不是所有价格都在跌，Nebius 10 月 1 日还把 B300 涨了 20%。</p><p style="color:#333333;font-weight:normal;font-size:16px;line-height:30px;font-family:Helvetica,Arial,sans-serif;hyphens:auto;text-align:justify;" data-flag="normal">3. 钱道理：东西多了就便宜。供求关系：东西多、买的人少，价格就跌；东西少、买的人多，价格就涨。菜市场、机票、酒店房间，都是同一个道理。</p><span><br></span><p style="color:#333333;font-weight:normal;font-size:16px;line-height:30px;font-family:Helvetica,Arial,sans-serif;hyphens:auto;text-align:justify;" data-flag="normal">00:00 开场：租金曲线往下跌，每小时 15 美元变 10 美元</p><p style="color:#333333;font-weight:normal;font-size:16px;line-height:30px;font-family:Helvetica,Arial,sans-serif;hyphens:auto;text-align:justify;" data-flag="normal">01:20 新闻：11 月 24–25 日，据报道租金下调、Anthropic 退租约 5 万张芯片</p><p style="color:#333333;font-weight:normal;font-size:16px;line-height:30px;font-family:Helvetica,Arial,sans-serif;hyphens:auto;text-align:justify;" data-flag="normal">08:02 大思路：AI 为什么要租房子——芯片是 AI 的家</p><p style="color:#333333;font-weight:normal;font-size:16px;line-height:30px;font-family:Helvetica,Arial,sans-serif;hyphens:auto;text-align:justify;" data-flag="normal">12:11 钱道理：供求关系，先从菜市场讲起</p><p style="color:#333333;font-weight:normal;font-size:16px;line-height:30px;font-family:Helvetica,Arial,sans-serif;hyphens:auto;text-align:justify;" data-flag="normal">14:13 假装算账：菜市场白菜，十颗白菜、一百个买家</p><p style="color:#333333;font-weight:normal;font-size:16px;line-height:30px;font-family:Helvetica,Arial,sans-serif;hyphens:auto;text-align:justify;" data-flag="normal">19:24 复述：新闻、大思路、钱道理，三句话</p><p style="color:#333333;font-weight:normal;font-size:16px;line-height:30px;font-family:Helvetica,Arial,sans-serif;hyphens:auto;text-align:justify;" data-flag="normal">21:01 结尾：今天便宜，明天再看</p><span><br></span><p style="color:#333333;font-weight:normal;font-size:16px;line-height:30px;font-family:Helvetica,Arial,sans-serif;hyphens:auto;text-align:justify;" data-flag="normal">租金 rent、芯片 chip、供给 supply、需求 demand、租客 tenant、指数 index、token token、崩盘 collapse</p>]]>
+                </description>
+                <enclosure
+                        length="20267181"
+                        type="audio/x-m4a"
+                        url="https://jt.ximalaya.com//GKwRIMAO48sEAJx6kAUE2kKA.m4a?channel=rss&amp;album_id=132235876&amp;track_id=1036879888&amp;uid=115661319&amp;jt=https://podcast.xmcdn.com/storages/8af7-audiofreehighqps/8B/1C/GKwRIMAO48sEAJx6kAUE2kKA.m4a"
+                />
+                <guid>xmly_track_1036879888</guid>
+                <pubDate>Mon, 30 Nov 2026 23:34:03 GMT</pubDate>
+                <itunes:duration>21:06</itunes:duration>
+                <itunes:explicit>false</itunes:explicit>
+                <itunes:image href="https://fdfs.xmcdn.com/storages/237c-audiofreehighqps/B5/AD/GAqh5RAOwRadAACPCAT11Nnh.jpg"></itunes:image>
+                <link>https://www.ximalaya.com/sound/1036879888</link>
+                <itunes:block>No</itunes:block>
+            </item>
+            <item>
+                <itunes:episodeType>full</itunes:episodeType>
+                    <itunes:episode>2</itunes:episode>
                 <title><![CDATA[金价跌了]]></title>
                 <itunes:title><![CDATA[金价跌了]]></itunes:title>
                 <description>
@@ -51,7 +72,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>2</itunes:episode>
+                    <itunes:episode>3</itunes:episode>
                 <title><![CDATA[小豆来了，它能替你办事]]></title>
                 <itunes:title><![CDATA[小豆来了，它能替你办事]]></itunes:title>
                 <description>
@@ -72,7 +93,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>3</itunes:episode>
+                    <itunes:episode>4</itunes:episode>
                 <title><![CDATA[Kimi 不写代码了，改去搞科研了]]></title>
                 <itunes:title><![CDATA[Kimi 不写代码了，改去搞科研了]]></itunes:title>
                 <description>
@@ -93,7 +114,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>4</itunes:episode>
+                    <itunes:episode>5</itunes:episode>
                 <title><![CDATA[AI 说它解开了 167 年没人解开的数学题]]></title>
                 <itunes:title><![CDATA[AI 说它解开了 167 年没人解开的数学题]]></itunes:title>
                 <description>
@@ -114,7 +135,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>5</itunes:episode>
+                    <itunes:episode>6</itunes:episode>
                 <title><![CDATA[AI 现在能替你操作电脑了]]></title>
                 <itunes:title><![CDATA[AI 现在能替你操作电脑了]]></itunes:title>
                 <description>
@@ -135,7 +156,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>6</itunes:episode>
+                    <itunes:episode>7</itunes:episode>
                 <title><![CDATA[AI股票一天暴跌，纳斯达克把今年的涨幅全吐回去了]]></title>
                 <itunes:title><![CDATA[AI股票一天暴跌，纳斯达克把今年的涨幅全吐回去了]]></itunes:title>
                 <description>
@@ -156,7 +177,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>7</itunes:episode>
+                    <itunes:episode>8</itunes:episode>
                 <title><![CDATA[AI眼镜来了，但有人说：先别买]]></title>
                 <itunes:title><![CDATA[AI眼镜来了，但有人说：先别买]]></itunes:title>
                 <description>
@@ -177,7 +198,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>8</itunes:episode>
+                    <itunes:episode>9</itunes:episode>
                 <title><![CDATA[AI 造了一个世界，你可以走进去改它]]></title>
                 <itunes:title><![CDATA[AI 造了一个世界，你可以走进去改它]]></itunes:title>
                 <description>
@@ -198,7 +219,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>9</itunes:episode>
+                    <itunes:episode>10</itunes:episode>
                 <title><![CDATA[英伟达赚翻了，但老板刚走]]></title>
                 <itunes:title><![CDATA[英伟达赚翻了，但老板刚走]]></itunes:title>
                 <description>
@@ -219,7 +240,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>10</itunes:episode>
+                    <itunes:episode>11</itunes:episode>
                 <title><![CDATA[问 AI 健康问题，答案可信吗？]]></title>
                 <itunes:title><![CDATA[问 AI 健康问题，答案可信吗？]]></itunes:title>
                 <description>
@@ -240,7 +261,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>11</itunes:episode>
+                    <itunes:episode>12</itunes:episode>
                 <title><![CDATA[谷歌的 AI 能看你的账单了]]></title>
                 <itunes:title><![CDATA[谷歌的 AI 能看你的账单了]]></itunes:title>
                 <description>
@@ -261,7 +282,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>12</itunes:episode>
+                    <itunes:episode>13</itunes:episode>
                 <title><![CDATA[微软宕机一整天，全世界的邮箱都停了]]></title>
                 <itunes:title><![CDATA[微软宕机一整天，全世界的邮箱都停了]]></itunes:title>
                 <description>
@@ -282,7 +303,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>13</itunes:episode>
+                    <itunes:episode>14</itunes:episode>
                 <title><![CDATA[ChatGPT 会替你付钱了，但它看不到你的卡号]]></title>
                 <itunes:title><![CDATA[ChatGPT 会替你付钱了，但它看不到你的卡号]]></itunes:title>
                 <description>
@@ -303,7 +324,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>14</itunes:episode>
+                    <itunes:episode>15</itunes:episode>
                 <title><![CDATA[AI坐进你的视频会议，替你记笔记]]></title>
                 <itunes:title><![CDATA[AI坐进你的视频会议，替你记笔记]]></itunes:title>
                 <description>
@@ -324,7 +345,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>15</itunes:episode>
+                    <itunes:episode>16</itunes:episode>
                 <title><![CDATA[阿里 Qwen4 来了，先出的是预览版]]></title>
                 <itunes:title><![CDATA[阿里 Qwen4 来了，先出的是预览版]]></itunes:title>
                 <description>
@@ -345,7 +366,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>16</itunes:episode>
+                    <itunes:episode>17</itunes:episode>
                 <title><![CDATA[Anthropic 要上市了——一家 AI 公司值多少钱？]]></title>
                 <itunes:title><![CDATA[Anthropic 要上市了——一家 AI 公司值多少钱？]]></itunes:title>
                 <description>
@@ -366,7 +387,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>17</itunes:episode>
+                    <itunes:episode>18</itunes:episode>
                 <title><![CDATA[AI 需要护栏吗？]]></title>
                 <itunes:title><![CDATA[AI 需要护栏吗？]]></itunes:title>
                 <description>
@@ -387,7 +408,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>18</itunes:episode>
+                    <itunes:episode>19</itunes:episode>
                 <title><![CDATA[Siri 要学会帮你办事了]]></title>
                 <itunes:title><![CDATA[Siri 要学会帮你办事了]]></itunes:title>
                 <description>
@@ -408,7 +429,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>19</itunes:episode>
+                    <itunes:episode>20</itunes:episode>
                 <title><![CDATA[OpenAI 融到 110 亿美元，到底值多少钱？]]></title>
                 <itunes:title><![CDATA[OpenAI 融到 110 亿美元，到底值多少钱？]]></itunes:title>
                 <description>
@@ -429,7 +450,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>20</itunes:episode>
+                    <itunes:episode>21</itunes:episode>
                 <title><![CDATA[AI 学会了阿姆的歌——它问过吗？]]></title>
                 <itunes:title><![CDATA[AI 学会了阿姆的歌——它问过吗？]]></itunes:title>
                 <description>
@@ -450,7 +471,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>21</itunes:episode>
+                    <itunes:episode>22</itunes:episode>
                 <title><![CDATA[Google 花 170 亿美元，在怀俄明州慢慢种一棵树]]></title>
                 <itunes:title><![CDATA[Google 花 170 亿美元，在怀俄明州慢慢种一棵树]]></itunes:title>
                 <description>
@@ -471,7 +492,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>22</itunes:episode>
+                    <itunes:episode>23</itunes:episode>
                 <title><![CDATA[AI短剧新规：扶持真人剧，规范AI剧]]></title>
                 <itunes:title><![CDATA[AI短剧新规：扶持真人剧，规范AI剧]]></itunes:title>
                 <description>
@@ -492,7 +513,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>23</itunes:episode>
+                    <itunes:episode>24</itunes:episode>
                 <title><![CDATA[AI 股价一天大跌：风险到底是什么？]]></title>
                 <itunes:title><![CDATA[AI 股价一天大跌：风险到底是什么？]]></itunes:title>
                 <description>
@@ -513,7 +534,7 @@ Keep wondering, keep learning, keep listening.</itunes:summary>
             </item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
-                    <itunes:episode>24</itunes:episode>
+                    <itunes:episode>25</itunes:episode>
                 <title><![CDATA[AI 停止按钮：给 AI 助手装个刹车]]></title>
                 <itunes:title><![CDATA[AI 停止按钮：给 AI 助手装个刹车]]></itunes:title>
                 <description>
